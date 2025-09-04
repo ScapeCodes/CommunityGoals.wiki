@@ -25,5 +25,7 @@ All goals share common fields:
 - **DISTANCE_TRAVELED** → Blocks walked/ran/swum  
 - **MONEY_DONATED** → Donate via `/goals donate`. Needs Vault.  
 - **DONATION_STORE** → Donations through CraftingStore  
+- **MYTHIC_MOB_KILL** → kill mobs from mythicmobs.
+- **MYTHIC_MOB_DAMAGE** → damage mobs from mythicmobs.
 
 See [Examples](./Examples.md) for sample configurations.
