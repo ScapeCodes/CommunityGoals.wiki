@@ -55,3 +55,20 @@ Below you’ll find all commands, their usage, and required permissions.
 | `communitygoals.use`     | Access to basic commands (`help`, `list`, `progress`) | ✅ Everyone |
 | `communitygoals.donate`  | Allows donating money to `MONEY_DONATED` goals | ❌ None |
 | `communitygoals.admin`   | Full admin control (reload, add, set, complete, test) | ❌ None |
+
+---
+
+## ⚡ Quick Reference Table
+
+| Command                       | Permission             | Usage Example                     |
+|-------------------------------|------------------------|-----------------------------------|
+| `/goals help`                 | `communitygoals.use`   | `/goals help`                     |
+| `/goals list`                 | `communitygoals.use`   | `/goals list`                     |
+| `/goals progress <id>`        | `communitygoals.use`   | `/goals progress mine_stone`      |
+| `/goals donate <amount>`      | `communitygoals.donate`| `/goals donate 1000`              |
+| `/goals reload`               | `communitygoals.admin` | `/goals reload`                   |
+| `/goals add <id> <amount>`    | `communitygoals.admin` | `/goals add mine_stone 500`       |
+| `/goals set <id> <amount>`    | `communitygoals.admin` | `/goals set mine_stone 10000`     |
+| `/goals complete <id>`        | `communitygoals.admin` | `/goals complete mine_stone`      |
+| `/goals test`                 | `communitygoals.admin` | `/goals test`                     |
+
