@@ -52,3 +52,11 @@ settings:
 ```
 
 * Prevents creative-mode players from contributing to goals if set to true.
+
+### **Goals**
+```yaml
+goals:
+  ........
+```
+
+All Goals are examples in [Goal Types](./Goal-Types.md)
