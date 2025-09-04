@@ -14,7 +14,7 @@ Below you’ll find all commands, their usage, and required permissions.
 
 ### `/goals list`
 - **Description:** Lists all active goals.
-- **Permission:** `communitygoals.use` *(default: everyone)*
+- **Permission:** `communitygoals.admin` *(default: everyone)*
 - **Usage:**  
 
 ### `/goals donate <amount>`
@@ -63,12 +63,11 @@ Below you’ll find all commands, their usage, and required permissions.
 | Command                       | Permission             | Usage Example                     |
 |-------------------------------|------------------------|-----------------------------------|
 | `/goals help`                 | `communitygoals.use`   | `/goals help`                     |
-| `/goals list`                 | `communitygoals.use`   | `/goals list`                     |
+| `/goals list`                 | `communitygoals.admin`   | `/goals list`                     |
 | `/goals progress <id>`        | `communitygoals.use`   | `/goals progress mine_stone`      |
 | `/goals donate <amount>`      | `communitygoals.donate`| `/goals donate 1000`              |
 | `/goals reload`               | `communitygoals.admin` | `/goals reload`                   |
 | `/goals add <id> <amount>`    | `communitygoals.admin` | `/goals add mine_stone 500`       |
 | `/goals set <id> <amount>`    | `communitygoals.admin` | `/goals set mine_stone 10000`     |
 | `/goals complete <id>`        | `communitygoals.admin` | `/goals complete mine_stone`      |
-| `/goals test`                 | `communitygoals.admin` | `/goals test`                     |
 
