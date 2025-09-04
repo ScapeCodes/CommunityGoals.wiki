@@ -1,4 +1,4 @@
-# 📘 Goal Examples
+__# 📘 Goal Examples
 
 This page provides **ready-to-use examples** for all goal types.  
 Copy these into your `config.yml` under the `goals:` section.
@@ -19,27 +19,27 @@ mine_stone:
     - "cgiveall key vote 3"
   reward-recipients: ONLINE
   reset-on-complete: true
-```
+```__
 
-**Placeholders:**
+__**Placeholders:**__
 
-* `%communitygoals_bar_mine_stone%` → progress bar
+__* `%communitygoals_bar_mine_stone%` → progress bar__
 
-* `%communitygoals_percent_mine_stone%` → percent complete
+__* `%communitygoals_percent_mine_stone%` → percent complete__
 
-* `%communitygoals_current_mine_stone%` → current progress
+__* `%communitygoals_current_mine_stone%` → current progress__
 
-* `%communitygoals_target_mine_stone%` → target value
+__* `%communitygoals_target_mine_stone%` → target value__
 
-* `%communitygoals_top_name_mine_stone_1%` → top contributor name
+__* `%communitygoals_top_name_mine_stone_1%` → top contributor name__
 
-* `%communitygoals_top_amount_mine_stone_1%` → top contributor amount
+__* `%communitygoals_top_amount_mine_stone_1%` → top contributor amount__
 
-* `%communitygoals_top_percent_mine_stone_1%` → top contributor percent
+__* `%communitygoals_top_percent_mine_stone_1%` → top contributor percent__
 
-* `%communitygoals_player_contrib_mine_stone%` → player’s contribution
+__* `%communitygoals_player_contrib_mine_stone%` → player’s contribution__
 
-* `%communitygoals_player_contrib_percent_mine_stone%` → player’s contribution percent
+__* `%communitygoals_player_contrib_percent_mine_stone%` → player’s contribution percent__
 
 ---
 
