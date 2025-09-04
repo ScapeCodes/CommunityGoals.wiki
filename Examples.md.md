@@ -115,3 +115,41 @@ craft_anvils:
 * `%communitygoals_player_contrib_craft_anvils%` → player’s contribution`
 
 * `%communitygoals_player_contrib_percent_craft_anvils%` → player’s contribution percent`
+
+---
+
+## 🎣 Fishing Example (`FISH_CAUGHT`)
+```yaml
+catch_cod:
+  enabled: true
+  label: 'Ocean Hunter'
+  type: FISH_CAUGHT
+  description: "Catch 5,000 cod!"
+  target: 5000
+  materials: [COD]
+  reward-commands:
+    - "broadcast &bThe seas provide! Everyone gets 2 Rare Keys."
+    - "cgiveall key rare 2"
+  reward-recipients: ONLINE
+  reset-on-complete: true
+```
+
+**Placeholders:**
+
+* `%communitygoals_bar_catch_cod%` → progress bar
+
+* `%communitygoals_percent_catch_cod%` → percent complete
+
+* `%communitygoals_current_catch_cod%` → current progress
+
+* `%communitygoals_target_catch_cod%` → target value
+
+* `%communitygoals_top_name_catch_cod_1%` → top contributor name
+
+* `%communitygoals_top_amount_catch_cod_1%` → top contributor amount
+
+* `%communitygoals_top_percent_catch_cod_1%` → top contributor percent
+
+* `%communitygoals_player_contrib_catch_cod%` → player’s contribution
+
+* `%communitygoals_player_contrib_percent_catch_cod%` → player’s contribution percent
