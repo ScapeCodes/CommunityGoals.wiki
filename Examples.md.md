@@ -5,7 +5,7 @@ Copy these into your `config.yml` under the `goals:` section.
 
 ---
 
-## ⛏️ Mining Example
+## ⛏️ Mining Example (`BLOCK_BREAK`)
 ```yaml
 mine_stone:
   enabled: true
