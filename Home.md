@@ -9,8 +9,8 @@ Progress can be displayed with PlaceholderAPI and broadcasted automatically.
 ---
 
 ## 📂 Wiki Index
-- [Configurations](./Configurations.md)
-- [Commands & Permissions](./Commands-&-Permissions.md)
-- [Goal Types](./Goal-Types.md)
-- [Placeholders](./Placeholders.md)
-- [Examples](./Examples.md)
+- [Configurations](./Configurations)
+- [Commands & Permissions](./Commands-&-Permissions)
+- [Goal Types](./Goal-Types)
+- [Placeholders](./Placeholders)
+- [Examples](./Examples)
