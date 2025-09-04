@@ -58,20 +58,20 @@ craft_anvils:
 
 **Placeholders:**
 
-`%communitygoals_bar_craft_anvils%` → progress bar
+``%communitygoals_bar_craft_anvils%` → progress bar`
 
-`%communitygoals_percent_craft_anvils%` → percent complete
+``%communitygoals_percent_craft_anvils%` → percent complete`
 
-`%communitygoals_current_craft_anvils%` → current progress
+``%communitygoals_current_craft_anvils%` → current progress`
 
-`%communitygoals_target_craft_anvils%` → target value
+``%communitygoals_target_craft_anvils%` → target value`
 
-`%communitygoals_top_name_craft_anvils_1%` → top contributor name
+``%communitygoals_top_name_craft_anvils_1%` → top contributor name`
 
-`%communitygoals_top_amount_craft_anvils_1%` → top contributor amount
+``%communitygoals_top_amount_craft_anvils_1%` → top contributor amount`
 
-`%communitygoals_top_percent_craft_anvils_1%` → top contributor percent
+``%communitygoals_top_percent_craft_anvils_1%` → top contributor percent`
 
-`%communitygoals_player_contrib_craft_anvils%` → player’s contribution
+``%communitygoals_player_contrib_craft_anvils%` → player’s contribution`
 
-`%communitygoals_player_contrib_percent_craft_anvils%` → player’s contribution percent
+``%communitygoals_player_contrib_percent_craft_anvils%` → player’s contribution percent`
