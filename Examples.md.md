@@ -21,6 +21,26 @@ mine_stone:
   reset-on-complete: true
 ```
 
+Placeholders:
+
+* `%communitygoals_bar_mine_stone%` → progress bar
+
+* `%communitygoals_percent_mine_stone%` → percent complete
+
+* `%communitygoals_current_mine_stone%` → current progress
+
+* `%communitygoals_target_mine_stone%` → target value
+
+* `%communitygoals_top_name_mine_stone_1%` → top contributor name
+
+* `%communitygoals_top_amount_mine_stone_1%` → top contributor amount
+
+* `%communitygoals_top_percent_mine_stone_1%` → top contributor percent
+
+* `%communitygoals_player_contrib_mine_stone%` → player’s contribution
+
+* `%communitygoals_player_contrib_percent_mine_stone%` → player’s contribution percent
+
 ---
 
 ## 🧱 Building Example (`BLOCK_PLACE`)
