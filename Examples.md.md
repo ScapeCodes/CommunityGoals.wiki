@@ -20,6 +20,7 @@ mine_stone:
   reward-recipients: ONLINE
   reset-on-complete: true
 ```
+
 ---
 
 ## 🧱 Building Example (`BLOCK_PLACE`)
@@ -37,6 +38,7 @@ place_bricks:
   reward-recipients: ONLINE
   reset-on-complete: true
 ```
+
 ---
 
 ## ⚒️ Crafting Example (`ITEM_CRAFT`)
@@ -53,3 +55,15 @@ craft_anvils:
   reward-recipients: ALL
   reset-on-complete: true
 ```
+
+**Placeholders:**
+
+`%communitygoals_bar_craft_anvils%` → progress bar
+`%communitygoals_percent_craft_anvils%` → percent complete
+`%communitygoals_current_craft_anvils%` → current progress
+`%communitygoals_target_craft_anvils%` → target value
+`%communitygoals_top_name_craft_anvils_1%` → top contributor name
+`%communitygoals_top_amount_craft_anvils_1%` → top contributor amount
+`%communitygoals_top_percent_craft_anvils_1%` → top contributor percent
+`%communitygoals_player_contrib_craft_anvils%` → player’s contribution
+`%communitygoals_player_contrib_percent_craft_anvils%` → player’s contribution percent
