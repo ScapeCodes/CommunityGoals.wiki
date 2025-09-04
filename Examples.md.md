@@ -21,7 +21,7 @@ mine_stone:
   reset-on-complete: true
 ```
 
-Placeholders:
+**Placeholders:**
 
 * `%communitygoals_bar_mine_stone%` → progress bar
 
