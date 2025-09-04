@@ -19,7 +19,7 @@ mine_stone:
     - "cgiveall key vote 3"
   reward-recipients: ONLINE
   reset-on-complete: true
-
+```
 ---
 
 ## 🧱 Building Example (`BLOCK_PLACE`)
@@ -36,7 +36,7 @@ place_bricks:
     - "token giveall 5"
   reward-recipients: ONLINE
   reset-on-complete: true
-
+```
 ---
 
 ## ⚒️ Crafting Example (`ITEM_CRAFT`)
@@ -52,3 +52,4 @@ craft_anvils:
     - "broadcast &dThe forge sings! +10% bonus drops for 24h."
   reward-recipients: ALL
   reset-on-complete: true
+```
