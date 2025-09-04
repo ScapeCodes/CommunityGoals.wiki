@@ -59,6 +59,26 @@ place_bricks:
   reset-on-complete: true
 ```
 
+**Placeholders:**
+
+`%communitygoals_bar_place_bricks%` → progress bar
+
+`%communitygoals_percent_place_bricks%` → percent complete
+
+`%communitygoals_current_place_bricks%` → current progress
+
+`%communitygoals_target_place_bricks%` → target value
+
+`%communitygoals_top_name_place_bricks_1%` → top contributor name
+
+`%communitygoals_top_amount_place_bricks_1%` → top contributor amount
+
+`%communitygoals_top_percent_place_bricks_1%` → top contributor percent
+
+`%communitygoals_player_contrib_place_bricks%` → player’s contribution
+
+`%communitygoals_player_contrib_percent_place_bricks%` → player’s contribution percent
+
 ---
 
 ## ⚒️ Crafting Example (`ITEM_CRAFT`)
